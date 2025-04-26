@@ -1,0 +1,13 @@
+// For install inertia and vue3
+npm install vue@latest
+composer require inertiajs/inertia-laravel
+// Create middleware
+php artisan inertia:middleware
+// Client-side
+npm install @inertiajs/vue3
+
+// for install ziggy to name route in vue
+composer require tightenco/ziggy
+
+// Link for avatar images
+php artisan storage:link
