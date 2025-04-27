@@ -1,0 +1,73 @@
+[Views]
+1. Home
+/
+首頁
+2. Login
+/login
+使用者登入
+3. Signin
+/signin
+使用者註冊
+4. Personal
+/personal
+使用者管理個人資訊
+5. Dashboard
+/dashboard
+管理員用以管理使用者
+6. Exhibition
+/Exhibition
+使用者查看展覽介紹
+7. Course
+/course
+四年之夏，使用者查看過往課程簡介
+8. StudentCard
+/student
+畢業生介紹，使用者查看畢業生，必且可以進行私密留言
+9. CommentWall
+畢業留言牆，登入使用者可以匿名在上方
+
+[Models]
+1. User
+- id
+- avatar
+- name
+- nickname
+- email
+- email_verified_at
+- password
+- remember_token
+- auth (admin, student, visitor)
+- created_at
+- updated_at
+
+2. Comment
+- id
+- commentor_id (FK,user_id)
+- content
+- created_at
+
+3. Message
+- id
+- sender (FK,user_id)
+- receiver (FK,user_id)
+- content
+
+4. StudentCard
+- id
+- user_id (FK,user_id)
+- picture
+- hashtag
+
+5. CardTag
+- id
+- title
+
+Pivot Table
+1. studentcard_tag
+
+[Controllers]
+1. AuthController
+2. UserController
+3. CommentController
+4. MessageController
+5. StudentCardController

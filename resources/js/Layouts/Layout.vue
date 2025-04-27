@@ -6,7 +6,10 @@
             <nav>
                 <div class="space-x-6">
                     <Link :href="route('home')" class="nav-link" :class="{ 'bg-slate-700': $page.component === 'Home' }">Home</Link>
-                    <Link :href="route('about')" class="nav-link" :class="{ 'bg-slate-700': $page.component === 'About' }">About</Link>
+                    <Link :href="route('exhibition')" class="nav-link" :class="{ 'bg-slate-700': $page.component === 'Exhibition' }">展區介紹</Link>
+                    <Link :href="route('course')" class="nav-link" :class="{ 'bg-slate-700': $page.component === 'Course' }">四年之夏</Link>
+                    <Link :href="route('student-card')" class="nav-link" :class="{ 'bg-slate-700': $page.component === 'StudentCard' }">畢業生小卡</Link>
+                    <Link :href="route('comment-wall')" class="nav-link" :class="{ 'bg-slate-700': $page.component === 'CommentWall' }">共通留言板</Link>
                 </div>
                 <div v-if="$page.props.auth.user" class="space-x-6 flex">
                     <img class="avatar" :src="$page.props.auth.user.avatar ? ('storage/' + $page.props.auth.user.avatar) : ('storage/avatars/default.png')" alt="User Avatar">
@@ -26,7 +29,7 @@
                 <a href="/about">About</a> -->
             </nav>
         </header>
-        <main class="p-4">
+        <main class="p-0">
             <slot />
         </main>
     </div>

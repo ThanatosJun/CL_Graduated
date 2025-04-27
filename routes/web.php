@@ -8,6 +8,11 @@ Route::get('/', function () {
     return Inertia::render('Home');
 })->name('home');
 
+Route::inertia('/exhibition', 'Exhibition')->name('exhibition');
+Route::inertia('/course', 'Course')->name('course');
+Route::inertia('/student-card', 'StudentCard')->name('student-card');
+Route::inertia('/comment-wall', 'CommentWall')->name('comment-wall');
+
 // Route::get('/about', function () {
 //     return Inertia('About', ['User' => 'Mike']);
 // });
