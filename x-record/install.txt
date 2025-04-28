@@ -11,3 +11,5 @@ composer require tightenco/ziggy
 
 // Link for avatar images
 php artisan storage:link
+
+npm install tailwind-scrollbar
