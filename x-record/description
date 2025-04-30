@@ -2,10 +2,113 @@
 [Home | 四年之夏]
 
 [前言]
-探索者，歡迎來到文字森林！此處是一座限時開啟的密林，在交錯的時空當中，充斥著種種挑戰以及故事。探索的過程雖然凶險萬分，但據說只要能夠親自攜帶一片寫著心願的葉子前往森林中心，並掛在綻放著紅花的大樹上，該心願便會實現，可如今只有一隊人馬成功。如果您確信要挑戰，請前往路口處領取心願葉。<br>願文與您同行，探索者。<br>By 探訪者公會
+探索者，歡迎來到文字森林！此處是一座限時開啟的密林，在交錯的時空當中，充斥著種種挑戰以及故事。探索的過程雖然凶險萬分，但據說只要能夠親自攜帶一片寫著心願的葉子前往森林中心，並掛在綻放著紅花的大樹上，該心願便會實現，可如今只有一隊人馬成功。如果您確信要挑戰，請前往路口處領取心願葉。
+<br>願文與您同行，探索者。
+<br>By 探索者公會
+
+[流水之屏]
+在進入神聖空間之前必然有個試煉，但這個試煉對我來說只是小事一件，今天我就要證明我才是真正的大天使。
+<br>或許那時我走進此處，便已迷失於一首首剛落筆而成的詩林中。美麗的詩句隨著我指尖的輕拂而緩緩剝落，我驚訝地發現其中羞藏的一方天地，有著春花秋月亦有金戈鐵馬。隨著世界的扭曲，急促的軍鼓與碎落的城牆逐漸轉換為悠揚的絲竹與落寞的自語。我抬頭看著歌樓中的士人舉著酒，對著大街上的邏兵與小巷中的百姓歌著曲，最後向著天地仰頭一飲。當我回過神來，我獨自立於文字森林之外，手中緊攥的心願葉也消失了！
+<br>我還沒真正進門就被趕出來了......
+<br>By 某個中二病細胞
 
 [甲金之地]
+本哥獨自翻看拓印著故事的冊子，上面的文字我根本沒看過，但不知道為什麼就是看的懂！這冊子是真好，痾.......好吧！雖然上面是有點灰塵，但真的不影響！不影響我防著一對情侶的閃光。
+<br>那對閃光彈原本牽著手，在旁邊的「吉祥話翻翻樂」翻到一片牌子寫著：「分分合合」。女孩盯著這句話，沉默了許久，終究輕聲問：「我們是分？還是合？」男孩沒有急著回答，只是輕輕牽緊了她的手，說：「如果妳想走一段自己的路，我會在我們交會的那一點，等妳。」
+<br>她望著他看了幾秒，我就已經看不下去了，只知道最後女方不知道從哪拿來了一枚刻著「文字森林」的古印，一起在寫著「永世不棄」的書籤上蓋下紅印，一前一後走進更深的林中。那兩人沒發現在他們離開後，那張「分分合合」的牌就莫名消失了！莫不是蓋枚印章有魔力？
+
+<br>那枚印章有著魔力！！
+<br>By 某個被閃的哥布林
 
 [思想之巔]
+今天閒來無事晃晃，走進這所所謂的「思想之巔」，據說，這個投票會影響未來哲學的走向。呵，真是有趣至極。
+<br>你看，這些思想家的理論各有千秋，但對我而言，他們仍處於某種框架中。他們的智慧是一種由時代、情境和個人限制造成的結晶，遠遠不足以囊括整個人類經驗的多樣性。而這正是哲學的悲哀——它往往只能在某些範圍內作為指引，但在更大範疇的真理面前，無論多麼高尚的理論，都難免顯得局限。所以我會投給誰呢？就不告訴你們！
+<br>你說我聽，但我並不一定認同
+<br>By 某個路過的西方哲學家
 
 [文豪之室]
+身為依靠賞金而活的我，今天卻是因為我的可愛女兒才進入這個文字森林。我的目的是前往文豪之室拿到一張不知道是誰的簽名作品，好像叫做野犬吧？
+<br>身為賞金獵人，五感敏銳是一定要的，在門外我就不斷聽到有人在低語，但一進到這個地方什麼人都沒有，只有一堆謎樣的圖像與一個選賞公告欄的大板子。我五大三粗哪裡懂什麼文學，不過是強出頭，想在女兒面前威風一次，反正做什麼都不對，先做回老本行撕一張看看吧......
+<br>這個懸賞不能撕下！
+<br>By 某個賞金獵人
+
+
+
+<!-- 活動標題 -->
+<h2 class="text-4xl font-bold text-center mb-6 text-green-800">各區特色互動</h2>
+
+<!-- 活動卡片容器 -->
+<div class="flex overflow-x-auto space-x-6 pb-4">
+    <!-- 活動卡片 1 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 1" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">詩詞選作品觀賞</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">進入廊道中張貼中文系同學們詩選、詞選、曲選的創作，讓我們一同觀賞有趣的故事與秘辛。</p>
+            <p class="text-green-600 font-semibold hover:underline"># 流水之屏</p>
+        </div>
+    </div>
+    <!-- 活動卡片 3 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 3" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">那些被塵土輕輕拂過的隻字片語</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">古老塵封的秘聞，今天將透過甲骨文與金文的拓片敘說一段又一段的過往，準備好揭開隱藏在骨骼和青銅中的DNA了嗎？</p>
+            <p class="text-green-600 font-semibold hover:underline"># 甲金之地</p>
+        </div>
+    </div>
+    <!-- 活動卡片 3 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 2" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">「金甲」吉祥語翻翻樂</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">甲古文或是金文的喜祥語看過嗎？古老而又神秘的九宮格等待您探索。</p>
+            <p class="text-green-600 font-semibold hover:underline"># 甲金之地 # 互動</p>
+        </div>
+    </di
+    <!-- 活動卡片 4 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 3" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">帶走專屬書籤</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">您可以透過吉祥語來選擇寫在書籤上的文字，或是自由發揮，再最後也可以加蓋我們刻有「文字森林」的印章，帶走您的專屬書籤。</p>
+            <p class="text-green-600 font-semibold hover:underline"># 甲金之地 # 互動</p>
+        </div>
+    </div>
+    <!-- 活動卡片 5 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 3" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">認識思想家</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">我們共選出五位中國過往思想家，包含莊子、荀子、王充、嵇康、王弼，並以客觀歷史與中文系同學們的主觀看法匯集成五本冊子，簡單介紹五位思想家</p>
+            <p class="text-green-600 font-semibold hover:underline"># 思想之巔</p>
+        </div>
+    </div>
+    <!-- 活動卡片 6 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 3" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">決戰思想之巔</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">莊子、荀子、王充、嵇康、王弼五位思想家後即將在思想之巔論辯，您的一票將影響他們論辯的結果，請為您所支持的你推投下神聖的一票。</p>
+            <p class="text-green-600 font-semibold hover:underline"># 思想之巔 # 互動</p>
+        </div>
+    </div>
+    <!-- 活動卡片 7 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 3" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">現代文豪</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">文豪的密室中展示著中文系同學們新詩、散文、小說等現代作品，他們能否成為一代文豪呢？</p>
+            <p class="text-green-600 font-semibold hover:underline"># 文豪之室</p>
+        </div>
+    </div>
+    <!-- 活動卡片 8 -->
+    <div class="flex-shrink-0 w-80 bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+        <img src="https://via.placeholder.com/400x200" alt="活動 3" class="w-full h-40 object-cover">
+        <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">逃出中文系</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">準備好成為中文系的一份子了嗎？沒有？那麼就逃出中文系吧！</p>
+            <p class="text-green-600 font-semibold hover:underline"># 文豪之室 # 互動</p>
+        </div>
+    </div>
+</div>

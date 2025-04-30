@@ -24,7 +24,7 @@
                 </div>
             </div>
         </div>
-
+        
         <!-- 展區介紹簡介 -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 p-8 items-center text-center">
             <div class="sm:col-span-2">
@@ -32,7 +32,7 @@
                 <hr>
             </div>
             <div class="justify-center">
-                <img src="../assets/images/exhibitionArea.png" alt="" class="w-full max-w-4xl object-contain py-6">
+                <img src="../assets/images/exhibitionArea.png" alt="" class="w-full max-w-4xl object-contain rounded-xl shadow-2xl transition duration-700 py-6">
                 <!-- 展區導覽 列出四個展區 -->
                 <div class="sm:col-span-2 text-center py-6 px-8">
                     <!-- <h2 class="text-3xl font-bold text-center text-amber-100 mb-10 tracking-wide">展區導覽</h2> -->
