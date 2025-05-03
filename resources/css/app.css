@@ -17,7 +17,7 @@
 
 @layer base {
     body {
-      font-family: "Poppins", sans-serif;
+      font-family: "Boku", "Dotgot", sans-serif;
       background-color: rgb(252, 249, 235); /* 深森林綠 */
     }
 }
@@ -75,7 +75,16 @@
         @apply w-8 h-8 overflow-auto rounded-full bg-lime-100 focus:outline-none focus:ring-1 focus:ring-lime-200 focus:ring-offset-2 focus:ring-offset-white;
     }
     hr {
-        @apply border-t-2 border-green-300 my-6 mx-auto w-3/4 bg-gradient-to-r from-green-200 to-green-500 shadow-xl;
+        @apply border-t-2 border-green-300 my-6 mx-auto w-3/4;
+
+        background: linear-gradient(to right, #4ade80, #166534); /* 綠色漸層：green-400 到 green-900 */
+        height: 2px;
+
+        box-shadow:
+            0 0 8px #4ade80,   /* green-400 較亮綠 */
+            0 0 16px #22c55e,  /* green-500 */
+            0 0 24px #15803d,  /* green-700 */
+            0 0 32px #166534;  /* green-900 */
     }
 }
 

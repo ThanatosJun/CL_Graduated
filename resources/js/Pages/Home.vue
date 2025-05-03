@@ -4,17 +4,25 @@
         <!-- 影片展示 -->
         <div class="relative">
             <video
-                src="@/assets/open02.mov"
+                :src="'videos/open02.mov'"
                 autoplay
                 loop
                 muted
                 playsinline
                 class="w-full h-screen object-cover" />
             <div class="absolute inset-0 flex justify-center items-center">
-                <div @click="toggleBlur":class="{
-                    'backdrop-blur-lg': isBlurred,
-                    'bg-[#1983341f] bg-opacity-60': true,
-                    'p-12 rounded-lg text-center shadow-lg transition-all duration-1000 ease-in-out cursor-pointer': true}">                    
+                <div
+                @click="toggleBlur"
+                :class="[
+                    'bg-[#1983341f] bg-opacity-60',
+                    'p-6 sm:p-10 md:p-16 lg:p-20 xl:p-24',
+                    'rounded-xl text-center shadow-2xl',
+                    'transition-all duration-700 ease-in-out',
+                    'cursor-pointer hover:bg-green-800/50',
+                    'max-w-[90%] sm:max-w-2xl md:max-w-3xl lg:max-w-4xl',
+                    { 'backdrop-blur-lg': isBlurred }
+                ]"
+                >
                     <h1 class="text-8xl sm:text-9xl font-bold font-boku text-[#bdf37f] mb-6 drop-shadow-lg">
                         文字森林
                     </h1>
@@ -32,7 +40,7 @@
                 <hr>
             </div>
             <div class="justify-center">
-                <img src="../assets/images/exhibitionArea.png" alt="" class="w-full max-w-4xl object-contain rounded-xl shadow-2xl transition duration-700 py-6">
+                <img :src="'images/exhibition/area.png'" alt="" class="w-full max-w-4xl object-contain rounded-xl shadow-2xl transition duration-700 py-6">
                 <!-- 展區導覽 列出四個展區 -->
                 <div class="sm:col-span-2 text-center py-6 px-8">
                     <!-- <h2 class="text-3xl font-bold text-center text-amber-100 mb-10 tracking-wide">展區導覽</h2> -->
@@ -146,18 +154,13 @@
     </div>
 </template>
 
-<script>
+<script setup>
 // 切換影片展示區文字背景模糊度
-export default {
-    data() {
-        return {
-        isBlurred: true,
-        };
-    },
-    methods: {
-        toggleBlur() {
-        this.isBlurred = !this.isBlurred;
-        },
-    },
-};
+import { ref } from 'vue'
+
+const isBlurred = ref(true)
+
+const toggleBlur = () => {
+  isBlurred.value = !isBlurred.value
+}
 </script>
