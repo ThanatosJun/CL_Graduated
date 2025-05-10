@@ -1,13 +1,13 @@
 <template>
   <div>
     <div
-      :class="['grid grid-cols-1 sm:grid-cols-2 gap-6 p-8 items-center', bgColor]"
+      class="grid grid-cols-1 sm:grid-cols-2 gap-6 p-8 items-center"
     >
-    <div :class="textOrderClass" class="text-center px-4 sm:px-6 md:px-8">
+    <div :class="[textOrderClass, textColor]" class="text-center px-4 sm:px-6 md:px-8">
       <!-- 主標題 -->
       <h2
         @click="isOpen = !isOpen"
-        class="cursor-pointer text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-[#000000] mb-4
+        class="cursor-pointer text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold mb-4
           transition-all duration-300 ease-in-out transform
           hover: hover:scale-[1.03]
           hover:[text-shadow:0_0_12px_#22c55e]
@@ -22,12 +22,12 @@
       <hr/>
 
       <!-- 標語 -->
-      <p class="text-xl sm:text-2xl md:text-3xl lg:text-4xl text-[#099151] tracking-wide my-8">
+      <p class="text-xl sm:text-2xl md:text-3xl lg:text-4xl tracking-wide my-8">
         {{ slogon }}
       </p>
 
       <!-- 簽名 -->
-      <p class="text-base sm:text-lg md:text-xl lg:text-2xl text-[#099151]">
+      <p class="text-base sm:text-lg md:text-xl lg:text-2xl">
         By {{ signature }}
       </p>
     </div>
@@ -37,7 +37,7 @@
         <img
           :src="image"
           alt="section image"
-          class="w-full max-w-xl h-auto object-contain rounded-xl shadow-2xl transition duration-700 ease-in-out hover:scale-102 hover:shadow-[#f7a900]"
+          class="w-full max-w-xl h-auto object-contain rounded-xl shadow-2xl transition duration-700 ease-in-out hover:scale-102"
         />
       </div>
     </div>
@@ -77,9 +77,9 @@ const props = defineProps({
   slogon: String,
   signature: String,
   image: String,
-  bgColor: {
+  textColor: {
     type: String,
-    default: '',
+    default: "text-[#099151]",
   },
   reverseOnDesktop: {
     type: Boolean,

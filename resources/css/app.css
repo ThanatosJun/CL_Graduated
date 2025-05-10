@@ -7,11 +7,48 @@
 @source '../**/*.blade.php';
 @source '../**/*.js';
 
+@font-face {
+    font-family: 'Boku';
+    src: url('fonts/YujiBoku-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Dotgot';
+    src: url('fonts/DotGothic16-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Oracle';
+    src: url('fonts/oracle.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'BronzeW';
+    src: url('fonts/bronzeW.ttc') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'BronzeB';
+    src: url('fonts/bronzeB.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 @theme {
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
     --font-boku: 'Boku', sans-serif;
     --font-dotgot: 'Dotgot', sans-serif;
+    --font-oracle: 'Oracle', sans-serif;
+    --font-bronze: 'bronzeW', 'bronzeB', sans-serif;
 }
 
 
@@ -86,19 +123,4 @@
             0 0 24px #15803d,  /* green-700 */
             0 0 32px #166534;  /* green-900 */
     }
-}
-
-
-@font-face {
-    font-family: 'Boku';
-    src: url('../../storage/app/public/fonts/YujiBoku-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Dotgot';
-    src: url('../../storage/app/public/fonts/DotGothic16-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
 }
