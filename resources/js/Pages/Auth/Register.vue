@@ -3,13 +3,6 @@
 import { useForm } from "@inertiajs/vue3";
 import TextInput from "../../Components/TextInput.vue";
 
-// const form = reactive({
-//     name:null,
-//     email:null,
-//     password:null,
-//     password_confirmation:null,
-// });
-
 const form = useForm({
     name:null,
     email:null,
@@ -25,7 +18,7 @@ const change = (e) =>{
 }
 
 const submit =() => {
-    form.post(route("register"), {
+    form.post(route("register.create"), {
         onError: () => form.reset('password', 'password_confirmation'),
     });
 };

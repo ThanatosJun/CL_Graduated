@@ -1,21 +1,29 @@
 <?php
 
 use Inertia\Inertia;
+use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\UserController;
+use App\Http\Controllers\CourseController;
+use App\Http\Controllers\CommentController;
+use App\Http\Controllers\StudentCardController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Middleware\IsAdmin;
 
 Route::get('/', function () {
     return Inertia::render('Home');
 })->name('home');
 
 Route::inertia('/exhibition', 'Exhibition')->name('exhibition');
-Route::inertia('/course', 'Course')->name('course');
-Route::inertia('/student-card', 'StudentCard')->name('student-card');
-Route::inertia('/comment-wall', 'CommentWall')->name('comment-wall');
+Route::get('/course', [CourseController::class, 'index'])->name('course');
+Route::inertia('/composition', 'Composition')->name('composition');
+Route::get('/student-card', [StudentCardController::class, 'index'])->name('student-card');
 
-// Route::get('/about', function () {
-//     return Inertia('About', ['User' => 'Mike']);
-// });
+
+Route::get('/comment-wall', [CommentController::class, 'index'])->name('comment-wall');
+Route::post('/comment-wall', [CommentController::class, 'create'])
+    ->middleware('auth')
+    ->name('comment-wall.create');
 
 Route::inertia('/about','About', ['User' => 'Mike'])->name('about');
 
@@ -24,10 +32,25 @@ Route::middleware('auth')->group(function(){
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 });
 
+Route::middleware(['auth', IsAdmin::class])->group(function () {
+    Route::get('/panel', [AdminController::class, 'index'])->name('panel');
+    Route::post('/panel/user', [UserController::class, 'create'])->name('user.create');
+    Route::delete('/panel/user/{user_id}', [UserController::class, 'delete'])->name('user.delete');
+    Route::put('/panel/user', [UserController::class, 'update'])->name('user.update');
+
+    Route::delete('/panel/comment/{comment_id}', [CommentController::class, 'delete'])->name('comment.delete');
+    Route::put('/panel/comment', [CommentController::class, 'update'])->name('comment.update');
+
+    Route::post('/panel/student-card', [StudentCardController::class, 'create'])->name('student-card.create');
+    Route::delete('/panel/student-card/{card_id}', [StudentCardController::class, 'delete'])->name('student-card.delete');
+    Route::put('/panel/student-card', [StudentCardController::class, 'update'])->name('student-card.update');
+});
+
 Route::middleware('guest')->group(function(){
     Route::inertia('/register', 'Auth/Register')->name('register');
-    Route::post('/register', [AuthController::class, 'register']);
+    Route::post('/register', [AuthController::class, 'register'])->name('register.create');
 
     Route::inertia('/login', 'Auth/Login')->name('login');
-    Route::post('/login', [AuthController::class, 'login']);
+    Route::post('/login', [AuthController::class, 'login'])->name('login.in');
+    Route::get('/login/vist', [AuthController::class, 'vist'])->name('login.vist');
 });

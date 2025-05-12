@@ -12,4 +12,8 @@ composer require tightenco/ziggy
 // Link for avatar images
 php artisan storage:link
 
-npm install tailwind-scrollbar
+// no this npm install tailwind-scrollbar
+
+// no this npm install vuejs-paginate-next --save
+
+npm install @inertiajs/inertia

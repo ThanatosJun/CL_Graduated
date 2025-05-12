@@ -10,10 +10,11 @@ const form = useForm({
 
 
 const submit =() => {
-    form.post(route("login"), {
+    form.post(route("login.in"), {
         onError: () => form.reset('password'),
     });
 };
+
 </script>
 <template>
     <Head title="| Login" />
@@ -29,11 +30,16 @@ const submit =() => {
                     <input type="checkbox" v-model="form.remember" />
                     <label>Remember me</label>
                 </div>
-                <p class="text-slate-600 mb-2">Need an account? <a :href="route('register')" class="text-link">Login</a></p>
+                <p class="text-slate-600 mb-2">Need an account? <a :href="route('register')" class="text-link">Register</a></p>
             </div>
             <div>
                 <button class="primary-btn" :disabled="form.processing">Login</button>
             </div>
         </form>
+        <button>
+            <div>
+                <Link :href='route("login.vist")'>訪客登入</Link>
+            </div>
+        </button>
     </div>
 </template>

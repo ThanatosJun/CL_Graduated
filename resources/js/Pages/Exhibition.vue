@@ -1,3 +1,36 @@
+<script setup>
+import { ref } from 'vue'
+
+const isBlurred = ref(true)
+
+const toggleBlur = () => {
+  isBlurred.value = !isBlurred.value
+}
+
+// 左右滑動
+
+const currentIndex = ref(0)
+const cardWidth = 336 // 320 + 16 (mx-2)
+
+import activities from '@/assets/activity.json';
+import areas from '@/assets/exhibitionArea.json';
+import thinkers from '@/assets/thinker.json';
+
+const area1 = areas[0];
+const area2 = areas[1];
+const area3 = areas[2];
+const area4 = areas[3];
+
+const next = () => {
+  if (currentIndex.value < activities.length - 1) currentIndex.value++
+}
+
+const prev = () => {
+  if (currentIndex.value > 0) currentIndex.value--
+}
+import Ex_Description from '@/components/Exhibition_Description.vue'
+</script>
+
 <template>
     <Head title=" | 展覽介紹" />
     <div>
@@ -44,7 +77,7 @@
             ▶
             </button>
 
-            <div class="overflow-hidden">
+            <div class="scroll-container overflow-x-auto scroll-smooth">
                 <div class="flex transition-transform duration-500 ease-in-out"
                     :style="{ transform: `translateX(-${currentIndex * cardWidth}px)` }">
                     <div v-for="(card, index) in activities" :key="index" class="flex-shrink-0 w-80 mx-2 bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
@@ -111,7 +144,7 @@
         </div>
 
         <!-- 甲金之地 -->
-        <div class="relative bg-[url('/images/exhibition/GlodGround_BG.jpg')] bg-center bg-cover">
+        <div class="relative bg-[url('/images/exhibition/GoldGround_BG.jpg')] bg-center bg-cover">
           <div class="absolute inset-0 bg-yellow-700/50 backdrop-brightness-multiply pointer-events-none z-0"></div>
           <div class="absolute inset-0 bg-gradient-to-b from-white/100 to-white/20 z-0"></div>
           <div class="relative z-2 pb-50">
@@ -122,7 +155,7 @@
               :signature="area2.signature"
               :image="area2.image"
               textColor="text-yellow-700"
-              reverseOnDesktop="true"
+              :reverseOnDesktop="true"
             />
             <!-- 甲金文故事與常用語 -->
             <div class="container mx-auto px-4 py-12">
@@ -198,12 +231,12 @@
               :signature="area4.signature"
               :image="area4.image"
               textColor="text-neutral-500"
-              reverseOnDesktop= true  
+              :reverseOnDesktop="true" 
             />
             <div class="flex justify-center p-10">
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-6 scale-100 w-full items-top">
                 <!-- 左側：遊戲說明 -->
-                <div class="relative flex flex-col items-center text-center space-y-5 bg-white p-6 rounded-xl shadow-md max-h-[1000px]
+                <div class="relative flex flex-col items-center text-center space-y-5 bg-slate-100 p-6 rounded-xl shadow-md max-h-[1000px]
                   border-green-40 transition duration-700 hover:scale-102 hover:shadow-neutral-900 hover:shadow-lg
                 ">
 
@@ -241,41 +274,17 @@
     </div>
 </template>
 
-<script setup>
-import { ref } from 'vue'
-
-const isBlurred = ref(true)
-
-const toggleBlur = () => {
-  isBlurred.value = !isBlurred.value
-}
-
-// 左右滑動
-
-const currentIndex = ref(0)
-const cardWidth = 336 // 320 + 16 (mx-2)
-
-import activities from '@/assets/activity.json';
-import areas from '@/assets/exhibitionArea.json';
-import thinkers from '@/assets/thinker.json';
-
-const area1 = areas[0];
-const area2 = areas[1];
-const area3 = areas[2];
-const area4 = areas[3];
-
-const next = () => {
-  if (currentIndex.value < activities.length - 1) currentIndex.value++
-}
-
-const prev = () => {
-  if (currentIndex.value > 0) currentIndex.value--
-}
-
-// 故事說明與展場介紹
-import Ex_Description from '@/components/Exhibition_Description.vue'
-</script>
-
 <style scoped>
+.scroll-container::-webkit-scrollbar {
+  height: 5px;
+}
 
+.scroll-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 128, 0, 0.3);
+  border-radius: 4px;
+}
 </style>

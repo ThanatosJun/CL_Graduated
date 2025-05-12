@@ -3,19 +3,15 @@
 namespace App\Http\Controllers;
 
 use App\Models\User;
-
+use Inertia\Inertia;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Storage;
-use Illuminate\Http\Request;
-// use Illuminate\Foundation\Auth\Access\AuthorizesRequests;
-// use Illuminate\Foundation\Bus\DispatchesJobs;
-// use Illuminate\Foundation\Validation\ValidatesRequests;
 // use Illuminate\Routing\Controller as BaseController;
 
 class AuthController extends Controller
 {
-    // use AuthorizesRequests, DispatchesJobs, ValidatesRequests;
     public function register(Request $request){
         // Validate
         $fields = $request->validate([
@@ -36,7 +32,7 @@ class AuthController extends Controller
         Auth::login($user);
 
         // Redirect
-        return redirect()->route('dashboard')->with('greet', 'Welcome to Laravel inertia Vue app');
+        return redirect()->route('dashboard')->with('greet', '歡迎來到文字森林');
     }
 
     public function login(Request $request){
@@ -44,10 +40,30 @@ class AuthController extends Controller
             'email' => ['required', 'email'],
             'password' => ['required'],
         ]);
-        
         if(Auth::attempt($fields, $request->remember)){
             $request->session()->regenerate();
-            return redirect()->intended('dashboard');
+            $user = Auth::user();
+            if ($user->role === 'admin') {
+                return redirect()->route('panel');
+            }
+            return redirect()->route('dashboard');
+        }
+
+        return back()->withErrors([
+            'email' => 'The provided credentials do not match our records.',
+        ])->onlyInput('email');
+    }
+
+    public function vist(Request $request){
+
+        $credentials = [
+            'email' => 'visitor0000@gmail.com',
+            'password' => 'visitor0000'
+        ];
+
+        if (Auth::attempt($credentials)) {
+            $request->session()->regenerate();
+            return redirect()->route('comment-wall');
         }
 
         return back()->withErrors([

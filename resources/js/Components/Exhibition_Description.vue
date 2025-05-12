@@ -37,7 +37,7 @@
         <img
           :src="image"
           alt="section image"
-          class="w-full max-w-xl h-auto object-contain rounded-xl shadow-2xl transition duration-700 ease-in-out hover:scale-102"
+          class="w-full max-w-xl h-auto object-contain rounded-xl shadow-2xl transition duration-700 ease-in-out hover:scale-102 hover:shadow-teal-300"
         />
       </div>
     </div>

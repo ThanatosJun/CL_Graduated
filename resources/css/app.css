@@ -55,7 +55,7 @@
 @layer base {
     body {
       font-family: "Boku", "Dotgot", sans-serif;
-      background-color: rgb(252, 249, 235); /* 深森林綠 */
+      background-color: rgb(236, 253, 243); /* 深森林綠 */
     }
 }
 
@@ -86,9 +86,6 @@
     }
     .text-link {
         @apply font-semibold text-lime-600 hover:text-lime-700;
-    }
-    .nav-link {
-        @apply text-white hover:bg-green-700 hover:text-yellow-100 rounded-md px-3 py-2 text-sm font-medium;
     }
     .title {
         @apply my-6 text-center text-3xl font-bold leading-9 text-green-900;

@@ -14,21 +14,28 @@
                 <div
                 @click="toggleBlur"
                 :class="[
-                    'bg-[#1983341f] bg-opacity-60',
+                    'bg-green-700/30',
                     'p-6 sm:p-10 md:p-16 lg:p-20 xl:p-24',
                     'rounded-xl text-center shadow-2xl',
                     'transition-all duration-700 ease-in-out',
-                    'cursor-pointer hover:bg-green-800/50',
+                    'cursor-pointer hover:bg-green-800/60',
                     'max-w-[90%] sm:max-w-2xl md:max-w-3xl lg:max-w-4xl',
                     { 'backdrop-blur-lg': isBlurred }
                 ]"
                 >
-                    <h1 class="text-8xl sm:text-9xl font-bold font-boku text-[#bdf37f] mb-6 drop-shadow-lg">
+                    <h1 class="text-8xl sm:text-9xl font-bold font-boku text-[#d4fcb5] mb-8 drop-shadow-[0_0_15px_rgba(189,243,127,0.8)]">
                         文字森林
                     </h1>
-                    <span class="text-4xl font-boku text-white italic">
+
+                    <!-- 副標語 -->
+                    <p class="text-3xl sm:text-4xl font-boku text-white my-4 italic drop-shadow-[0_0_10px_rgba(255,255,255,0.4)]">
                         陽光燦爛，綠樹如蔭
-                    </span>
+                    </p>
+
+                    <!-- 展覽資訊 -->
+                    <h3 class="text-lg sm:text-xl md:text-2xl font-semibold text-[#c6fad6] mt-6 tracking-wide drop-shadow-[0_0_8px_rgba(195,243,210,0.8)]">
+                        國立中央大學｜中國文學系｜114級畢業成果展
+                    </h3>
                 </div>
             </div>
         </div>
