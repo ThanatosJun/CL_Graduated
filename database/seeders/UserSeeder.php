@@ -14,10 +14,11 @@ class UserSeeder extends Seeder
      */
     public function run(): void
     {
-        User::factory()->count(1)->state([
-            'email' => 'admin0000@gmail.com',
-            'password' => Hash::make('admin0000'),
+        User::factory()->state([
+            'email' => env('ADMIN_EMAIL', 'admin@example.com'),
+            'password' => Hash::make(env('ADMIN_PASSWORD', 'changeme123')),
             'role' => 'admin',
+            'name' => 'Admin',
         ])->create();
         User::factory()->count(1)->state([
             'email' => 'visitor0000@gmail.com',
