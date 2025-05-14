@@ -17,5 +17,6 @@ class DatabaseSeeder extends Seeder
         $this->call(CourseSeeder::class);
         $this->call(PersonalityTypeMapSeeder::class);
         $this->call(StudentCardSeeder::class);
+        $this->call(ArticleSeeder::class);
     }
 }

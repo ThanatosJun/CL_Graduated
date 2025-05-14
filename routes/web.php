@@ -3,6 +3,7 @@
 use Inertia\Inertia;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\CourseController;
 use App\Http\Controllers\CommentController;
@@ -16,10 +17,10 @@ Route::get('/', function () {
 
 Route::inertia('/exhibition', 'Exhibition')->name('exhibition');
 Route::get('/course', [CourseController::class, 'index'])->name('course');
-Route::inertia('/article', 'Article')->name('article');
 Route::get('/student-card', [StudentCardController::class, 'index'])->name('student-card');
 Route::get('/comment-wall', [CommentController::class, 'index'])->name('comment-wall');
-
+Route::get('/article', [ArticleController::class, 'index'])->name('article');
+Route::get('/article/{id}', [ArticleController::class, 'show'])->name('articles.show');
 Route::inertia('/about','About', ['User' => 'Mike'])->name('about');
 
 Route::middleware('auth')->group(function(){

@@ -93,7 +93,7 @@ const submit = () => {
         URL.revokeObjectURL(form.preview);
         form.preview = null
       }
-      alert('學生小卡已成功建立')
+      
     },
     onError: (errors) => {
       console.error(errors)
