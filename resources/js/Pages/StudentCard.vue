@@ -77,7 +77,7 @@ watch(filterTag, () => {
             </div>
             <div class="flex-grow">
               <img 
-                :src="card.picture" 
+                :src="'/storage/' + card.picture" 
                 :alt="card.name" 
                 class="w-full h-full object-contain rounded"
               />
@@ -101,7 +101,7 @@ watch(filterTag, () => {
       <div class="md:w-1/2 flex items-center justify-center">
         <div class="relative group">
           <img 
-            :src="selected.picture" 
+            :src="'/storage/' + selected.picture" 
             :alt="selected.name" 
             class="w-full max-w-[400px] h-[400px] object-cover rounded-xl shadow-lg transition-transform duration-300 group-hover:scale-105"
           />

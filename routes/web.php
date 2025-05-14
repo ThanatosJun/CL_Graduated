@@ -16,7 +16,7 @@ Route::get('/', function () {
 
 Route::inertia('/exhibition', 'Exhibition')->name('exhibition');
 Route::get('/course', [CourseController::class, 'index'])->name('course');
-Route::inertia('/composition', 'Composition')->name('composition');
+Route::inertia('/article', 'Article')->name('article');
 Route::get('/student-card', [StudentCardController::class, 'index'])->name('student-card');
 
 

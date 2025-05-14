@@ -17,3 +17,5 @@ php artisan storage:link
 // no this npm install vuejs-paginate-next --save
 
 npm install @inertiajs/inertia
+
+php artisan storage:link

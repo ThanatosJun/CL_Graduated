@@ -76,7 +76,7 @@
         @apply bg-yellow-100 shadow-md; /* 整體背景偏黃亮色 */
     }
     nav {
-        @apply sticky top-0 z-50 p-5 w-full mx-auto flex items-center justify-between bg-[#122b20] text-white shadow-md; /* nav特別變成深綠色 */
+        @apply sticky top-0 z-50 p-5 w-full mx-auto flex items-center justify-between bg-green-900 text-lime-100 shadow-md; /* nav特別變成深綠色 */
     }
     main {
         @apply w-full mx-auto; /* 主要內容區塊保持亮色系 */

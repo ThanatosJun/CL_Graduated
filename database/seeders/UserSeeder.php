@@ -17,8 +17,8 @@ class UserSeeder extends Seeder
         User::factory()->state([
             'email' => env('ADMIN_EMAIL', 'admin@example.com'),
             'password' => Hash::make(env('ADMIN_PASSWORD', 'changeme123')),
-            'role' => 'admin',
-            'name' => 'Admin',
+            'role' => env('ADMIN_ROLE'),
+            'name' => env('ADMIN_NAME'),
         ])->create();
         User::factory()->count(1)->state([
             'email' => 'visitor0000@gmail.com',

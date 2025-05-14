@@ -13,9 +13,9 @@ class AdminController extends Controller
     public function index()
     {
         // 取得所有必要資料
-        $users = User::select('id', 'name', 'email', 'role', 'fakename')->get();
-        $studentCards = StudentCard::select('id', 'name', 'slogan')->get();
-        $comments = Comment::select('id', 'nickname', 'content')->get();
+        $users = User::select('id', 'name', 'email', 'role', 'fakename','avatar')->get();
+        $studentCards = StudentCard::select('id','personality_type_id', 'name', 'slogan', 'picture')->get();
+        $comments = Comment::select('id', 'nickname', 'content', 'created_at')->get();
 
         // 傳給 Inertia Vue 頁面
         return Inertia::render('Panel/admin', [

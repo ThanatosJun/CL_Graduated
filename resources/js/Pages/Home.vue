@@ -14,26 +14,26 @@
                 <div
                 @click="toggleBlur"
                 :class="[
-                    'bg-green-700/30',
+                    isBlurred ? 'bg-green-700/40' : 'bg-amber-100/10',
                     'p-6 sm:p-10 md:p-16 lg:p-20 xl:p-24',
                     'rounded-xl text-center shadow-2xl',
                     'transition-all duration-700 ease-in-out',
-                    'cursor-pointer hover:bg-green-800/60',
+                    'cursor-pointer hover:bg-green-800/80',
                     'max-w-[90%] sm:max-w-2xl md:max-w-3xl lg:max-w-4xl',
                     { 'backdrop-blur-lg': isBlurred }
                 ]"
                 >
-                    <h1 class="text-8xl sm:text-9xl font-bold font-boku text-[#d4fcb5] mb-8 drop-shadow-[0_0_15px_rgba(189,243,127,0.8)]">
+                    <h1 class="text-8xl sm:text-9xl font-semibold text-[#FFFFF0] mb-8 drop-shadow-[0_0_15px_rgba(189,243,127,0.8)]">
                         文字森林
                     </h1>
 
                     <!-- 副標語 -->
-                    <p class="text-3xl sm:text-4xl font-boku text-white my-4 italic drop-shadow-[0_0_10px_rgba(255,255,255,0.4)]">
+                    <p class="text-3xl sm:text-4xl font-semibold text-[#FDF6EC] my-4 italic drop-shadow-[0_0_10px_rgba(255,255,255,0.4)]">
                         陽光燦爛，綠樹如蔭
                     </p>
 
                     <!-- 展覽資訊 -->
-                    <h3 class="text-lg sm:text-xl md:text-2xl font-semibold text-[#c6fad6] mt-6 tracking-wide drop-shadow-[0_0_8px_rgba(195,243,210,0.8)]">
+                    <h3 class="text-lg sm:text-xl md:text-2xl font-semibold text-[#BCE7B2] mt-6 tracking-wide drop-shadow-[0_0_8px_rgba(195,243,210,0.8)]">
                         國立中央大學｜中國文學系｜114級畢業成果展
                     </h3>
                 </div>
@@ -52,16 +52,16 @@
                 <div class="sm:col-span-2 text-center py-6 px-8">
                     <!-- <h2 class="text-3xl font-bold text-center text-amber-100 mb-10 tracking-wide">展區導覽</h2> -->
                     <div class="flex flex-wrap gap-8 w-full">
-                        <Link :href="route('exhibition') + '#'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
+                        <Link :href="route('exhibition') + '#waterScreen'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
                             <h3 class="text-xl font-semibold text-center">流水之屏</h3>
                         </Link>
-                        <Link :href="route('exhibition') + '#'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
+                        <Link :href="route('exhibition') + '#goldGround'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
                             <h3 class="text-xl font-semibold text-center">甲金之地</h3>
                         </Link>
-                        <Link :href="route('exhibition') + '#'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
+                        <Link :href="route('exhibition') + '#ideaTop'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
                             <h3 class="text-xl font-semibold text-center">思想之巔</h3>
                         </Link>
-                        <Link :href="route('exhibition') + '#'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
+                        <Link :href="route('exhibition') + '#literaryMaster'" class="w-full sm:flex-1 bg-yellow-100 p-6 rounded-lg shadow-lg transition-all duration-300 ease-in-out hover:bg-green-300 hover:scale-105 cursor-pointer">
                             <h3 class="text-xl font-semibold text-center">文豪之室</h3>
                         </Link>
                     </div>

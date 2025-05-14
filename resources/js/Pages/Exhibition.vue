@@ -28,7 +28,7 @@ const next = () => {
 const prev = () => {
   if (currentIndex.value > 0) currentIndex.value--
 }
-import Ex_Description from '@/components/Exhibition_Description.vue'
+import Ex_Description from '@/Components/Exhibition_Description.vue'
 </script>
 
 <template>
@@ -93,7 +93,7 @@ import Ex_Description from '@/components/Exhibition_Description.vue'
         </div>
 
         <!-- 流水之屏 -->
-        <div class="relative bg-[url('/images/exhibition/WaterScreen_BG.jpg')] bg-center bg-cover">
+        <div id="waterScreen" class="relative bg-[url('/images/exhibition/WaterScreen_BG.jpg')] bg-center bg-cover">
           <div class="absolute inset-0 bg-blue-700/50 backdrop-brightness-multiply pointer-events-none z-0"></div>
           <div class="absolute inset-0 bg-gradient-to-b from-white/100 to-white/20 z-0"></div>
           <div class="relative z-3 pb-50">
@@ -144,7 +144,7 @@ import Ex_Description from '@/components/Exhibition_Description.vue'
         </div>
 
         <!-- 甲金之地 -->
-        <div class="relative bg-[url('/images/exhibition/GoldGround_BG.jpg')] bg-center bg-cover">
+        <div id="goldGround" class="relative bg-[url('/images/exhibition/GoldGround_BG.jpg')] bg-center bg-cover">
           <div class="absolute inset-0 bg-yellow-700/50 backdrop-brightness-multiply pointer-events-none z-0"></div>
           <div class="absolute inset-0 bg-gradient-to-b from-white/100 to-white/20 z-0"></div>
           <div class="relative z-2 pb-50">
@@ -187,7 +187,7 @@ import Ex_Description from '@/components/Exhibition_Description.vue'
 
 
         <!-- 思想之巔 -->
-        <div class="relative bg-[url('/images/exhibition/IdeaTop_BG.png')] bg-center bg-cover">
+        <div id="ideaTop" class="relative bg-[url('/images/exhibition/IdeaTop_BG.png')] bg-center bg-cover">
           <div class="absolute inset-0 bg-green-800/60 backdrop-brightness-multiply pointer-events-none z-0"></div>
           <div class="absolute inset-0 bg-gradient-to-b from-white/100 to-white/20 z-0"></div>
           <div class="relative z-1 pb-50">
@@ -221,7 +221,7 @@ import Ex_Description from '@/components/Exhibition_Description.vue'
           </svg>
         </div>
         <!-- 文豪之室 -->
-        <div class="relative bg-[url('/images/exhibition/LiteraryMaster_BG.jpg')] bg-center bg-cover">
+        <div id="literaryMaster" class="relative bg-[url('/images/exhibition/LiteraryMaster_BG.jpg')] bg-center bg-cover">
           <div class="absolute inset-0 bg-gradient-to-b from-white/100 to-white/20 z-0"></div>
           <div class="relative">
             <Ex_Description

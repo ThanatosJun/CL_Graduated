@@ -6,7 +6,7 @@ use Illuminate\Http\Request;
 use Inertia\Inertia;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Log;
-
+use Illuminate\Support\Facades\Storage;
 use App\Models\StudentCard;
 use App\Models\PersonalityType;
 
@@ -42,14 +42,27 @@ class StudentCardController extends Controller
         $request->validate([
             'name' => 'required|string|max:255',
             'slogan' => 'nullable|string|max:255',
+            'personality_type_id' => 'required|integer|exists:personality_types,id', 
         ]);
 
-        $card = StudentCard::findOrFail($request->input('id'));
-        $card->update([
-            'name' => $request->input('name'),
-            'slogan' => $request->input('slogan'),
-        ]);
+        $card = StudentCard::findOrFail($request->id);
+        $data = [
+            'name' => $request->name,
+            'personality_type_id' => $request->personality_type_id,
+            'slogan' => $request->slogan,
+        ];
 
-        return redirect()->back()->with('success', '學生卡已更新');
+        if ($request->hasFile('picture')) {
+            
+            if ($card->picture && !str_contains($card->picture, 'default.png')) {
+                Storage::disk('public')->delete($card->picture);
+            }
+            
+            $data['picture'] = Storage::disk('public')->put('cards', $request->file('picture'));
+        }
+
+        $card->update($data);
+
+        return back()->with('success', '學生卡已更新');
     }
 }

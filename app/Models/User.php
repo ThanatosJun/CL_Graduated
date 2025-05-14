@@ -20,8 +20,10 @@ class User extends Authenticatable
     protected $fillable = [
         'avatar',
         'name',
+        'fakename',
         'email',
         'password',
+        'role'
     ];
 
     /**
@@ -32,7 +34,6 @@ class User extends Authenticatable
     protected $hidden = [
         'password',
         'remember_token',
-        'role',
     ];
 
     /**
