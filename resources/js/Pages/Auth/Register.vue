@@ -1,7 +1,7 @@
 <script setup>
 // import { reactive } from 'vue';
 import { useForm } from "@inertiajs/vue3";
-import TextInput from "../../Components/TextInput.vue";
+import TextInput from "@/Components/TextInput.vue";
 
 const form = useForm({
     name:null,
@@ -35,7 +35,7 @@ const submit =() => {
                         <span class="bg-white/70 pb-2 text-center">Avatar</span>
                     </label>
                     <input type="file" @input="change" id="avatar" hidden />
-                    <img class="object-cover w-28 h-28" :src="form.preview ?? 'storage/avatars/default.png'" alt="preview image">
+                    <img class="object-cover w-28 h-28" :src="form.preview ?? '/storage/avatars/default.png'" alt="preview image">
                 </div>
                 <p class="error mt-2">{{ form.errors.avatar }}</p>
              </div>

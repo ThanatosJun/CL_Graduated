@@ -29,11 +29,10 @@ class UserController extends Controller
 
     public function update(Request $request)
     {
-        // Check authentication and authorization
         if (!auth()->check() || auth()->user()->role !== 'admin') {
             return back()->with('error', '你沒有權限更改此資料');
         }
-        // Validate request data
+    
         $validated = $request->validate([
             'id' => ['required', 'exists:users,id'],
             'avatar' => ['file', 'nullable', 'image', 'max:2048'], // Increased max size, added image validation
@@ -44,29 +43,24 @@ class UserController extends Controller
             'password' => ['nullable', 'min:6'], // Removed 'confirmed' if not using password_confirmation
         ]);
 
-        // Initialize data array first
         $data = [
-            'role' => $request->role,
-            'name' => $request->name,
-            'fakename' => $request->fakename,
-            'email' => $request->email,
+            'role' => $validated['role'],
+            'name' => $validated['name'],
+            'fakename' => $validated['fakename'] ?? null,
+            'email' => $validated['email'],
         ];
 
         $user = User::findOrFail($request->id);
         // Handle avatar upload if present
         if ($request->hasFile('avatar')) {
-            // Get the user to check if they already have an avatar
             
-            // Delete old avatar if it exists and is not the default one
             if ($user->avatar && !str_contains($user->avatar, 'default.png')) {
                 Storage::disk('public')->delete($user->avatar);
             }
             
-            // Store new avatar
             $data['avatar'] = Storage::disk('public')->put('avatars', $request->file('avatar'));
         }
 
-        // Handle password if provided
         if ($request->filled('password')) {
             $data['password'] = Hash::make($request->password); // Hash the password
         }
@@ -76,4 +70,37 @@ class UserController extends Controller
 
         return back()->with('success', '使用者已更新');
     }
+
+    public function create(Request $request)
+    {
+        if (!auth()->check() || auth()->user()->role !== 'admin') {
+            return back()->with('error', '你沒有權限新增此資料');
+        }
+        $validated = $request->validate([
+            'name' => 'required|string|max:255',
+            'fakename' => 'nullable|string|max:255',
+            'email' => 'required|email|unique:users,email',
+            'password' => 'required|string|min:6',
+            'role' => 'required|in:admin,student,normal,visitor',
+            'avatar' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg,webp|max:2048',
+        ]);
+
+        if ($request->hasFile('avatar')) {
+            $avatarPath = $request->file('avatar')->store('avatars', 'public');
+        } else {
+            $avatarPath = 'avatars/default.png';
+        }
+
+        User::create([
+            'name' => $validated['name'],
+            'fakename' => $validated['fakename'],
+            'email' => $validated['email'],
+            'password' => Hash::make($validated['password']),
+            'role' => $validated['role'],
+            'avatar' => $avatarPath,
+        ]);
+
+        return redirect()->back()->with('success', '使用者新增成功');
+    }
+
 }

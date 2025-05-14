@@ -23,8 +23,8 @@
 
     <!-- User Tab -->
     <div v-if="activeTab === 'users'">
-       <div class="mb-2">
-        <button class="btn bg-blue-600" @click="createStudentCard">+新增使用者</button>
+      <div class="mb-2">
+        <Link :href="route('ad.user')" class="nav-link btn">+新增使用者</Link>
       </div>
       <TableList
         title="使用者列表"
@@ -49,7 +49,7 @@
     <!-- StudentCard Tab -->
     <div v-else-if="activeTab === 'studentCards'">
       <div class="mb-2">
-        <button class="btn bg-blue-600" @click="createStudentCard">+新增卡片</button>
+        <Link :href="route('ad.student-card')" class="nav-link btn">+新增學生小卡</Link>
       </div>
       <TableList
         title="畢業生小卡列表"
@@ -72,7 +72,7 @@
     <!-- Comment Tab -->
     <div v-else-if="activeTab === 'comments'">
       <div class="mb-2">
-        <button class="btn bg-blue-600" @click="createStudentCard">+新增留言</button>
+        <Link :href="route('ad.comment')" class="nav-link btn">+新增留言</Link>
       </div>
       <TableList
         title="留言列表"
@@ -83,7 +83,7 @@
           { key: 'created_at', label: '留言時間' },
         ]"
         :items="comments"
-        :editingItem="editingItem?.type === 'card' ? editingItem : null"
+        :editingItem="editingItem?.type === 'comment' ? editingItem : null"
         @edit="editComment"
         @save="saveComment"
         @cancel="cancelEdit"

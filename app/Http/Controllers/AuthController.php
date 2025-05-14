@@ -15,7 +15,7 @@ class AuthController extends Controller
     public function register(Request $request){
         // Validate
         $fields = $request->validate([
-            'avatar' => ['file', 'nullable', 'max:300'],
+            'avatar' => ['file', 'nullable', 'max:2048'],
             'name' => ['required', 'max:255'],
             'email' => ['required', 'email', 'max:255', 'unique:users'],
             'password' => ['required', 'confirmed', 'min:6'],
@@ -43,7 +43,7 @@ class AuthController extends Controller
         if(Auth::attempt($fields, $request->remember)){
             $request->session()->regenerate();
             $user = Auth::user();
-            if ($user->role === 'admin') {
+            if (auth()->check() && $user->role === 'admin') {
                 return redirect()->route('panel');
             }
             return redirect()->route('dashboard');
@@ -77,4 +77,5 @@ class AuthController extends Controller
         $request->session()->regenerateToken();
         return redirect()->route('home');
     }
+    
 }

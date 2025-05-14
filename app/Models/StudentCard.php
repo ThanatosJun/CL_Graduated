@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class StudentCard extends Model
 {
-    protected $fillable = ['name', 'hope', 'slogan', 'picture'];
+    protected $fillable = ['name', 'hope', 'slogan', 'picture', 'personality_type_id'];
     // A commment belongs to a personality_type
     public function personality()
     {

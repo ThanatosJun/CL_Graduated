@@ -18,29 +18,28 @@ Route::inertia('/exhibition', 'Exhibition')->name('exhibition');
 Route::get('/course', [CourseController::class, 'index'])->name('course');
 Route::inertia('/article', 'Article')->name('article');
 Route::get('/student-card', [StudentCardController::class, 'index'])->name('student-card');
-
-
 Route::get('/comment-wall', [CommentController::class, 'index'])->name('comment-wall');
-Route::post('/comment-wall', [CommentController::class, 'create'])
-    ->middleware('auth')
-    ->name('comment-wall.create');
 
 Route::inertia('/about','About', ['User' => 'Mike'])->name('about');
 
 Route::middleware('auth')->group(function(){
     Route::inertia('/dashboard', 'Dashboard')->name('dashboard');
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
+    Route::post('/comment-wall', [CommentController::class, 'create'])->name('comment-wall.create');
 });
 
 Route::middleware(['auth', IsAdmin::class])->group(function () {
     Route::get('/panel', [AdminController::class, 'index'])->name('panel');
+    Route::inertia('/panel/user', 'Panel/NewUserCreate')->name('ad.user');
     Route::post('/panel/user', [UserController::class, 'create'])->name('user.create');
     Route::delete('/panel/user/{user_id}', [UserController::class, 'delete'])->name('user.delete');
     Route::put('/panel/user', [UserController::class, 'update'])->name('user.update');
 
+    Route::inertia('/panel/comment', 'Panel/NewCommentCreate')->name('ad.comment');
     Route::delete('/panel/comment/{comment_id}', [CommentController::class, 'delete'])->name('comment.delete');
     Route::put('/panel/comment', [CommentController::class, 'update'])->name('comment.update');
 
+    Route::inertia('/panel/student-card', 'Panel/NewStudentCardCreate')->name('ad.student-card');
     Route::post('/panel/student-card', [StudentCardController::class, 'create'])->name('student-card.create');
     Route::delete('/panel/student-card/{card_id}', [StudentCardController::class, 'delete'])->name('student-card.delete');
     Route::put('/panel/student-card', [StudentCardController::class, 'update'])->name('student-card.update');

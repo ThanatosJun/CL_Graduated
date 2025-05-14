@@ -9,35 +9,35 @@
 
 @font-face {
     font-family: 'Boku';
-    src: url('fonts/YujiBoku-Regular.ttf') format('truetype');
+    src: url('/fonts/YujiBoku-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Dotgot';
-    src: url('fonts/DotGothic16-Regular.ttf') format('truetype');
+    src: url('/fonts/DotGothic16-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Oracle';
-    src: url('fonts/oracle.ttf') format('truetype');
+    src: url('/fonts/oracle.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'BronzeW';
-    src: url('fonts/bronzeW.ttc') format('truetype');
+    src: url('/fonts/bronzeW.ttc') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'BronzeB';
-    src: url('fonts/bronzeB.ttf') format('truetype');
+    src: url('/fonts/bronzeB.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
