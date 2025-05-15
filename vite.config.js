@@ -13,4 +13,12 @@ export default defineConfig({
         tailwindcss(),
         vue(),
     ],
+    build: {
+        minify: 'terser', // 改用 terser 才能客製壓縮選項
+        terserOptions: {
+        format: {
+            comments: false, // 去除註解
+        },
+        },
+    },
 });

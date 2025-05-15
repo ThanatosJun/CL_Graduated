@@ -32,24 +32,24 @@ export default {
       const gallery = this.$refs.gallery;
       let scrollAmount = 0;
 
-      // 每隔30ms自動滾動
-      setInterval(() => {
-        scrollAmount += 1; // 滾動的距離，根據圖片的寬度來調整
 
-        // 當滾動到最右邊，將第一張圖片移到末尾，實現無縫循環
+      setInterval(() => {
+        scrollAmount += 1;
+
+
         if (scrollAmount >= gallery.scrollWidth - gallery.clientWidth) {
-          // 重置滾動距離
+
           scrollAmount = 0;
-          // 創建一個新圖片元素並移到結尾
+
           const firstImage = gallery.firstElementChild;
           gallery.appendChild(firstImage);
         }
 
         gallery.scrollTo({
           left: scrollAmount,
-          behavior: 'smooth', // 平滑滾動
+          behavior: 'smooth', 
         });
-      }, 30); // 每30ms 滾動一次
+      }, 30);
     },
   },
 };
@@ -57,7 +57,7 @@ export default {
 
 <style scoped>
 .gallery-wrapper {
-  overflow: hidden; /* 隱藏超出邊界的內容 */
+  overflow: hidden;
 }
 
 #gallery {
@@ -67,7 +67,7 @@ export default {
 }
 
 #gallery::-webkit-scrollbar {
-  display: none; /* 隱藏滑動條 */
+  display: none;
 }
 
 #gallery img {

@@ -24,6 +24,7 @@ return new class extends Migration
      */
     public function down(): void
     {
+        Schema::dropIfExists('student_cards');
         Schema::dropIfExists('personality_types');
     }
 };

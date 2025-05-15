@@ -19,3 +19,5 @@ php artisan storage:link
 npm install @inertiajs/inertia
 
 php artisan storage:link
+
+npm install terser

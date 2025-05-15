@@ -21,12 +21,10 @@ class UserSeeder extends Seeder
             'name' => env('ADMIN_NAME'),
         ])->create();
         User::factory()->count(1)->state([
-            'email' => 'visitor0000@gmail.com',
-            'password' => Hash::make('visitor0000'),
-            'role' => 'visitor',
-            'fakename' => null,
+            'email' => env('VISTER_EMAIL', 'visitor0000@gmail.com'),
+            'password' => Hash::make(env('VISTER_PASSWORD', 'visitor0000')),
+            'role' => env('VISTER_ROLE', 'visitor'),
+            'fakename' => env('VISTER_FAKENAME', '無名'),
         ])->create();
-
-        User::factory()->count(10)->create();
     }
 }

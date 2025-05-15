@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('student_cards', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('personality_type_id')->constrained('personality_types');
+            $table->foreignId('personality_type_id')->nullable()->constrained('personality_types')->onDelete('set null');
             $table->string('name');
             $table->string('slogan');
             $table->text('hope');
