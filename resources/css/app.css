@@ -54,8 +54,13 @@
 
 @layer base {
     body {
-      font-family: "Boku", "Dotgot", sans-serif;
-      background-color: rgb(236, 253, 243); /* 深森林綠 */
+        font-family: "Boku", "Dotgot", sans-serif;
+        background-image:
+        linear-gradient(rgba(214, 226, 219, 0.7), rgba(5, 83, 28, 0.7)),
+        url('wood.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
     }
 }
 
@@ -73,16 +78,16 @@
         @apply block text-sm font-medium leading-6 text-green-900 first-letter:capitalize;
     }
     header {
-        @apply bg-yellow-100 shadow-md; /* 整體背景偏黃亮色 */
+        @apply bg-yellow-100 shadow-md;
     }
     nav {
         @apply sticky top-0 z-50 p-5 w-full mx-auto flex items-center justify-between bg-green-900 text-lime-100 shadow-md; /* nav特別變成深綠色 */
     }
     main {
-        @apply w-full mx-auto; /* 主要內容區塊保持亮色系 */
+        @apply w-full mx-auto;
     }
     .primary-btn {
-        @apply flex w-full justify-center rounded-md bg-lime-500 px-3 py-1.5 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-lime-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-600 disabled:bg-slate-400 disabled:cursor-wait;
+        @apply flex w-full justify-center rounded-md bg-lime-500 px-3 py-1.5 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-lime-600 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-lime-600 disabled:bg-slate-400 disabled:cursor-wait;
     }
     .text-link {
         @apply font-semibold text-lime-600 hover:text-lime-700;

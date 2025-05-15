@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-gradient-to-br from-green-50 to-white py-12 px-4">
+  <div class="min-h-screen py-12 px-4">
     <div class="max-w-7xl mx-auto space-y-10">
       <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-green-900 text-center tracking-wide drop-shadow">
         🌱 必修課程導覽

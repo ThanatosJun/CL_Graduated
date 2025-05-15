@@ -32,7 +32,6 @@ import Ex_Description from '@/Components/Exhibition_Description.vue'
 </script>
 
 <template>
-    <Head title=" | 展覽介紹" />
     <div>
         <div class="relative">
             <img :src="'videos/open02.gif'" alt="a image for forest walking road" class="w-full h-screen object-cover" />

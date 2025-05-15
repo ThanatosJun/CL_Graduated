@@ -21,7 +21,6 @@ Route::get('/student-card', [StudentCardController::class, 'index'])->name('stud
 Route::get('/comment-wall', [CommentController::class, 'index'])->name('comment-wall');
 Route::get('/article', [ArticleController::class, 'index'])->name('article');
 Route::get('/article/{id}', [ArticleController::class, 'show'])->name('articles.show');
-Route::inertia('/about','About', ['User' => 'Mike'])->name('about');
 
 Route::middleware('auth')->group(function(){
     Route::inertia('/dashboard', 'Dashboard')->name('dashboard');
@@ -36,14 +35,23 @@ Route::middleware(['auth', IsAdmin::class])->group(function () {
     Route::delete('/panel/user/{user_id}', [UserController::class, 'delete'])->name('user.delete');
     Route::put('/panel/user', [UserController::class, 'update'])->name('user.update');
 
-    Route::inertia('/panel/comment', 'Panel/NewCommentCreate')->name('ad.comment');
-    Route::delete('/panel/comment/{comment_id}', [CommentController::class, 'delete'])->name('comment.delete');
-    Route::put('/panel/comment', [CommentController::class, 'update'])->name('comment.update');
+    Route::inertia('/panel/course', 'Panel/NewCourseCreate')->name('ad.course');
+    Route::post('/panel/course', [CourseController::class, 'create'])->name('course.create');
+    Route::delete('/panel/course/{course_id}', [CourseController::class, 'delete'])->name('course.delete');
+    Route::put('/panel/course', [CourseController::class, 'update'])->name('course.update');
+
+    Route::inertia('/panel/article', 'Panel/NewArticleCreate')->name('ad.article');
+    Route::post('/panel/article', [ArticleController::class, 'create'])->name('article.create');
+    Route::delete('/panel/article/{article_id}', [ArticleController::class, 'delete'])->name('article.delete');
+    Route::put('/panel/article', [ArticleController::class, 'update'])->name('article.update');
 
     Route::inertia('/panel/student-card', 'Panel/NewStudentCardCreate')->name('ad.student-card');
     Route::post('/panel/student-card', [StudentCardController::class, 'create'])->name('student-card.create');
     Route::delete('/panel/student-card/{card_id}', [StudentCardController::class, 'delete'])->name('student-card.delete');
     Route::put('/panel/student-card', [StudentCardController::class, 'update'])->name('student-card.update');
+
+    Route::delete('/panel/comment/{comment_id}', [CommentController::class, 'delete'])->name('comment.delete');
+    Route::put('/panel/comment', [CommentController::class, 'update'])->name('comment.update');
 });
 
 Route::middleware('guest')->group(function(){

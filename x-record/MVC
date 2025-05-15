@@ -71,3 +71,11 @@ Pivot Table
 3. CommentController
 4. MessageController
 5. StudentCardController
+
+
+[Article Type]
+1. 詩選
+2. 詞選
+3. 曲選
+4. 新詩
+5. 現代文學

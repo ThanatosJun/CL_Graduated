@@ -1,5 +1,4 @@
 <template>
-    <Head title=" | Home" />
     <div class="flex-col">
         <!-- 影片展示 -->
         <div class="relative">

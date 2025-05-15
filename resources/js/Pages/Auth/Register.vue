@@ -24,9 +24,8 @@ const submit =() => {
 };
 </script>
 <template>
-    <Head title="| Register" />
     <h1 class="title">Register a new account</h1>
-    <div class="w-2/4 mx-auto">
+    <div class="w-2/4 mx-auto m-5">
         <form @submit.prevent="submit">
             <!-- Upload Avatar -->
              <div class="grid place-items-center">
@@ -48,7 +47,7 @@ const submit =() => {
 
             <TextInput label="confirm password" type="password" v-model="form.password_confirmation" />
             <div>
-                <p class="text-slate-600 mb-2">Already a user? <a :href="route('login')" class="text-link">Login</a></p>
+                <p class="text-slate-600 mb-2">Already a user? <a :href="route('login')" class="text-link text-green-300">Login</a></p>
                 <button class="primary-btn" :disabled="form.processing">Register</button>
             </div>
         </form>

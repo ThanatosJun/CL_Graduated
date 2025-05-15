@@ -88,12 +88,12 @@ const submit = () => {
   form.post(route('student-card.create'), {
     forceFormData: true,
     onSuccess: () => {
-      form.reset()
+      form.reset();
       if (form.preview) {
         URL.revokeObjectURL(form.preview);
         form.preview = null
       }
-      
+      alert('學生小卡新增成功');
     },
     onError: (errors) => {
       console.error(errors)

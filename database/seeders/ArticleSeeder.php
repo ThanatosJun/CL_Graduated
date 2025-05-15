@@ -4,6 +4,9 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
 use App\Models\Article;
+use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Carbon;
 
 class ArticleSeeder extends Seeder
 {
@@ -12,9 +15,16 @@ class ArticleSeeder extends Seeder
      *
      * @return void
      */
-    public function run()
+    public function run(): void
     {
-        // 這裡你可以指定生成資料的數量，例如生成 50 篇文章
-        Article::factory()->count(50)->create();
+        $json = Storage::get('data/articles.json', JSON_THROW_ON_ERROR);
+        $articles = json_decode($json, true);
+
+        $now = Carbon::now();
+        foreach ($articles as &$article) {
+            $article['created_at'] = $now;
+            $article['updated_at'] = $now;
+        }
+        DB::table('articles')->insert($articles);
     }
 }

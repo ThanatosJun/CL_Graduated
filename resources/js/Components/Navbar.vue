@@ -5,7 +5,7 @@
       <div class="flex items-center flex-shrink-0 mr-2">
         
         <Link @click="closeMenu" :href="route('home')" class="nav-link flex text-xl font-bold whitespace-nowrap" :class="{ 'bg-green-700': $page.component === 'Home' }">
-          <img src="@/assets/logo.png" alt="Logo" class="h-8 w-8 mx-1" />
+          <img src="@/assets/logo.png" alt="Logo" class="h-8 w-8 mx-1 bg-slate-200 p-1 rounded" />
           <p class="mx-1">文字森林</p>
         </Link>
       </div>
@@ -27,7 +27,7 @@
         <div class="flex flex-col lg:flex-row lg:items-center space-y-2 lg:space-y-0 lg:space-x-6">
           <Link @click="closeMenu" :href="route('exhibition')" class="nav-link" :class="{ 'bg-green-700': $page.component === 'Exhibition' }">展區介紹</Link>
           <Link @click="closeMenu" :href="route('course')" class="nav-link" :class="{ 'bg-green-700': $page.component === 'Course' }">四年之夏</Link>
-          <Link @click="closeMenu" :href="route('article')" class="nav-link" :class="{ 'bg-green-700': $page.component === 'Article' }">長篇作品</Link>
+          <Link @click="closeMenu" :href="route('article')" class="nav-link" :class="{ 'bg-green-700': $page.component === 'Article' }">文章總覽</Link>
           <Link @click="closeMenu" :href="route('student-card')" class="nav-link" :class="{ 'bg-green-700': $page.component === 'StudentCard' }">畢業生小卡</Link>
           <Link @click="closeMenu" :href="route('comment-wall')" class="nav-link" :class="{ 'bg-green-700': $page.component === 'CommentWall' }">共通留言板</Link>
         </div>

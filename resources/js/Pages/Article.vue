@@ -1,7 +1,8 @@
 <template>
-  <main class="max-w-5xl mx-auto px-4 py-8">
-    <h1 class="text-3xl font-bold mb-6">文章總覽</h1>
-
+  <div class="max-w-5xl mx-auto px-4 py-8">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-green-900 text-center tracking-wide drop-shadow">
+      ꕥ 文章總覽
+    </h1>
     <!-- 分類切換 -->
     <div class="flex flex-wrap gap-2 mb-6">
       <button
@@ -36,7 +37,7 @@
         <p class="text-gray-700 text-sm line-clamp-3 mt-2">{{ article.excerpt }}</p>
       </Link>
     </div>
-  </main>
+  </div>
 </template>
 
 <script setup>

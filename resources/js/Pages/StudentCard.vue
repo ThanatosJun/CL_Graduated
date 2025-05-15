@@ -34,6 +34,9 @@ watch(filterTag, () => {
 
 <template>
   <div class="m-10">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-green-900 text-center tracking-wide drop-shadow">
+      ✉ 畢業生小卡
+    </h1>
     <div class="mt-10">
       <!-- 標籤切換區 -->
       <div class=" flex flex-wrap gap-2 justify-center">
@@ -51,7 +54,7 @@ watch(filterTag, () => {
       </div>
   
       <!-- 選擇卡牌區域 -->
-      <div class="p-8 bg-green-50 relative">
+      <div class="p-8 relative rounded-2xl my-4">
         <!-- 左側導航按鈕 -->
         <button 
           @click="scrollPrev"

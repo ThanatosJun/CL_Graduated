@@ -26,7 +26,6 @@ class CommentController extends Controller
         ]);
 
         $comment = new Comment();
-        // auth()->loginUsingId(1);
         $comment->commentor_id = auth()->id();
         $comment->nickname = $request->input('nickname');
         $comment->content = $request->input('content');

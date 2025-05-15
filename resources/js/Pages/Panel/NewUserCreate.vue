@@ -71,7 +71,7 @@ function submit() {
       if (form.preview) {
         URL.revokeObjectURL(form.preview);
       }
-      alert('使用者新增成功')
+      alert('使用者新增成功');
     },
     onError: (err) => {
       console.error(err);

@@ -12,15 +12,15 @@ class UserController extends Controller
 {
     public function delete($user_id)
     {
-        $user = User::findOrFail($user_id);
-
         if (!auth()->check() || auth()->user()->role !== 'admin') {
-            return back()->with('error', '你沒有權限刪除這則留言');
+            return back()->with('error', '你沒有權限刪除帳號');
         }
 
-        if (auth()->id() == $user->id) {
+        if (auth()->id() == $user_id) {
             return back()->with('error', '你不能刪除自己的帳號');
         }
+
+        $user = User::findOrFail($user_id);
 
         $user->delete();
 
